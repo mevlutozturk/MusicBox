@@ -1,0 +1,8 @@
+mido>=1.3.2
+python-rtmidi>=1.5.8
+pyserial>=3.5
+pyfluidsynth>=1.3.3
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10
+requests>=2.31

@@ -1,0 +1,12 @@
+APP_TITLE = "Stepper MIDI Piano Roll"
+FPS = 60
+MOTORS = 8
+DEFAULT_BAUDRATE = 115200
+DEFAULT_NOTE_MIN = 36
+DEFAULT_NOTE_MAX = 96
+DEFAULT_PIXELS_PER_SECOND = 180
+DEFAULT_MOTOR_NOTE_MIN = 40
+DEFAULT_MOTOR_NOTE_MAX = 88
+COLORS = {"white_note":"#6ec1ff","black_note":"#ff8a65","bg":"#0f1220","grid":"#24293d","text":"#d7def5","playline":"#4caf50","active":"#ffd54f","panel":"#171b2c","note_border":"#0a0d18"}
+WHITE_NOTES = {0,2,4,5,7,9,11}
+BLACK_NOTES = {1,3,6,8,10}
